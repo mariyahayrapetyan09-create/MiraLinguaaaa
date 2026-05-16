@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "204892741353",
+    "project_id": "filmenglish-a0dd9",
+    "storage_bucket": "filmenglish-a0dd9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:204892741353:android:0da49af52f6b3efd219a78",
+        "android_client_info": {
+          "package_name": "com.example.englishmovie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0F_ltjRA8F6qcvENxlspFXWTy8M-VfLA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:204892741353:android:8f8136c5f3e174d8219a78",
+        "android_client_info": {
+          "package_name": "com.example.fimenglish"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0F_ltjRA8F6qcvENxlspFXWTy8M-VfLA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
